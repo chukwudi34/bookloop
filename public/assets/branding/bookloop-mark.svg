@@ -1,0 +1,30 @@
+<svg width="120" height="100" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftCover" x1="12" y1="14" x2="58" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7438E0"/>
+      <stop offset="100%" stop-color="#43158F"/>
+    </linearGradient>
+    <linearGradient id="leftPage" x1="20" y1="16" x2="59" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A55EB"/>
+      <stop offset="100%" stop-color="#6025C7"/>
+    </linearGradient>
+    <linearGradient id="rightCover" x1="62" y1="14" x2="108" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#16A36A"/>
+    </linearGradient>
+    <linearGradient id="rightPage" x1="61" y1="16" x2="100" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <!-- Left Outer Cover -->
+  <path d="M10 22C10 18.6863 12.6863 16 16 16H48C54.6274 16 60 21.3726 60 28V86C56.5 82.5 50.5 80 43 80H16C12.6863 80 10 77.3137 10 74V22Z" fill="url(#leftCover)"/>
+  <!-- Left Inner Page -->
+  <path d="M19 18C19 14.6863 21.6863 12 25 12H48C54.6274 12 60 17.3726 60 24V82C56 77.5 49.5 74.5 42 74.5H23C20.7909 74.5 19 72.7091 19 70.5V18Z" fill="url(#leftPage)"/>
+  <!-- Right Outer Cover -->
+  <path d="M110 22C110 18.6863 107.314 16 104 16H72C65.3726 16 60 21.3726 60 28V86C63.5 82.5 69.5 80 77 80H104C107.314 80 110 77.3137 110 74V22Z" fill="url(#rightCover)"/>
+  <!-- Right Inner Page -->
+  <path d="M101 18C101 14.6863 98.3137 12 95 12H72C65.3726 12 60 17.3726 60 24V82C64 77.5 70.5 74.5 78 74.5H97C99.2091 74.5 101 72.7091 101 70.5V18Z" fill="url(#rightPage)"/>
+  <!-- Center Spine Crease -->
+  <path d="M60 22V85" stroke="#31106B" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+</svg>

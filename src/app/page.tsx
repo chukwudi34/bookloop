@@ -1,69 +1,178 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import React, { useState } from "react";
+import Link from "next/link";
+import { motion } from "framer-motion";
+import { ArrowRight, BookOpen, RefreshCw, ShieldCheck, Sparkles } from "lucide-react";
+import { MobileShell } from "@/components/navigation/MobileShell";
+import { BottomSheet } from "@/components/modals/BottomSheet";
+import { ASSETS } from "@/lib/assets";
+
+export default function SplashWelcomePage() {
+  const [learnMoreOpen, setLearnMoreOpen] = useState(false);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <MobileShell bgClass="bg-white">
+      <div className="relative flex-1 flex flex-col items-center justify-between px-6 pt-12 pb-8 overflow-hidden">
+        {/* Soft lavender top radial aura matching reference */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[380px] h-[260px] rounded-full bg-[#EEE7FF]/75 blur-3xl"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+
+        {/* Brand Logo Header */}
+        <motion.div
+          initial={false}
+          animate={{ opacity: 1, y: 0 }}
+          className="relative z-10 flex flex-col items-center text-center mt-2"
+        >
+          <img
+            src={ASSETS.branding.mark}
+            alt="BookLoop mark"
+            className="w-20 h-16 object-contain"
+          />
+          <h1 className="mt-2 text-[34px] font-extrabold tracking-tight text-[#43158F] leading-none">
+            BookLoop
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-1.5 text-[12px] font-medium text-[#77758A] tracking-wide">
+            Buy · Sell · Exchange · Reuse
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+        </motion.div>
+
+        {/* Headline + Tagline */}
+        <motion.div
+          initial={false}
+          animate={{ opacity: 1, y: 0 }}
+          className="relative z-10 text-center mt-6 px-2"
+        >
+          <h2 className="text-[26px] font-extrabold text-[#17152B] leading-[1.18]">
+            Give Books
+            <br />
+            Another Chance!
+          </h2>
+          <p className="mt-3 text-sm font-medium text-[#77758A] leading-relaxed">
+            Save money. Support
+            <br />
+            another learner.
+          </p>
+        </motion.div>
+
+        {/* Stack of Books Illustration */}
+        <motion.div
+          initial={false}
+          animate={{ opacity: 1, scale: 1 }}
+          className="relative z-10 w-full flex items-center justify-center my-3"
+        >
+          <img
+            src={ASSETS.onboarding.splashBooks}
+            alt="Stack of colorful educational textbooks"
+            className="w-[240px] h-[210px] object-contain"
+          />
+        </motion.div>
+
+        {/* Actions */}
+        <motion.div
+          initial={false}
+          animate={{ opacity: 1, y: 0 }}
+          className="relative z-10 w-full flex flex-col items-center gap-3.5"
+        >
+          <Link
+            href="/onboarding"
+            className="w-full rounded-full bg-gradient-to-r from-[#6025C7] to-[#43158F] py-4 px-6 text-[15px] font-bold text-white shadow-[0_10px_24px_rgba(96,37,199,0.34)] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <span>Get Started</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+
+          <div className="flex items-center gap-5">
+            <button
+              type="button"
+              onClick={() => setLearnMoreOpen(true)}
+              className="text-sm font-bold text-[#6025C7] py-1 px-2"
+            >
+              Learn More
+            </button>
+            <span className="text-[#E9E5F1]">|</span>
+            <Link
+              href="/home"
+              className="text-sm font-semibold text-[#77758A] hover:text-[#6025C7] py-1 px-2"
+            >
+              Browse Demo
+            </Link>
+          </div>
+        </motion.div>
+      </div>
+
+      <BottomSheet
+        open={learnMoreOpen}
+        onClose={() => setLearnMoreOpen(false)}
+        title="How BookLoop Works"
+      >
+        <div className="space-y-3">
+          <div className="flex items-start gap-3 rounded-2xl bg-[#FAF9FF] p-3.5 border border-[#E9E5F1]">
+            <div className="w-9 h-9 rounded-xl bg-[#EEE7FF] text-[#6025C7] flex items-center justify-center shrink-0">
+              <BookOpen className="w-4 h-4" />
+            </div>
+            <div>
+              <p className="text-xs font-bold text-[#17152B]">
+                School-Matched Textbooks
+              </p>
+              <p className="text-[11px] text-[#77758A] mt-0.5 leading-relaxed">
+                Find approved Primary &amp; Secondary textbooks used at schools in
+                Ijebu Ode, Abeokuta, Lagos, and Ibadan.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3 rounded-2xl bg-[#FAF9FF] p-3.5 border border-[#E9E5F1]">
+            <div className="w-9 h-9 rounded-xl bg-[#DCFCE7] text-[#16A36A] flex items-center justify-center shrink-0">
+              <RefreshCw className="w-4 h-4" />
+            </div>
+            <div>
+              <p className="text-xs font-bold text-[#17152B]">
+                Buy, Sell, Exchange &amp; Donate
+              </p>
+              <p className="text-[11px] text-[#77758A] mt-0.5 leading-relaxed">
+                Save up to 60% every term or swap outgrown books directly with
+                verified parents.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3 rounded-2xl bg-[#FAF9FF] p-3.5 border border-[#E9E5F1]">
+            <div className="w-9 h-9 rounded-xl bg-[#FEF3C7] text-[#D97706] flex items-center justify-center shrink-0">
+              <ShieldCheck className="w-4 h-4" />
+            </div>
+            <div>
+              <p className="text-xs font-bold text-[#17152B]">
+                Safe School &amp; Community Pickups
+              </p>
+              <p className="text-[11px] text-[#77758A] mt-0.5 leading-relaxed">
+                Meet at your child&apos;s school gate or verified community
+                pickup hubs.
+              </p>
+            </div>
+          </div>
+
+          <div className="pt-2 grid grid-cols-2 gap-2.5">
+            <Link
+              href="/auth"
+              onClick={() => setLearnMoreOpen(false)}
+              className="rounded-full border border-[#6025C7] py-3 text-center text-xs font-bold text-[#6025C7]"
+            >
+              Sign In
+            </Link>
+            <Link
+              href="/home"
+              onClick={() => setLearnMoreOpen(false)}
+              className="rounded-full bg-[#6025C7] py-3 text-center text-xs font-bold text-white flex items-center justify-center gap-1.5"
+            >
+              <Sparkles className="w-3.5 h-3.5" />
+              Enter App
+            </Link>
+          </div>
         </div>
-      </main>
-    </div>
+      </BottomSheet>
+    </MobileShell>
   );
 }

@@ -1,26 +1,94 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary-purple: #6025c7;
+  --deep-purple: #43158f;
+  --secondary-purple: #eee7ff;
+  --light-lavender: #f5f1ff;
+  --success-green: #16a36a;
+  --dark-text: #17152b;
+  --secondary-text: #77758a;
+  --bg-app: #faf9ff;
+  --white: #ffffff;
+  --border-color: #e9e5f1;
+  --warning: #eba43b;
+  --error: #d94848;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary-purple);
+  --color-primary-deep: var(--deep-purple);
+  --color-secondary-purple: var(--secondary-purple);
+  --color-lavender: var(--light-lavender);
+  --color-success: var(--success-green);
+  --color-ink: var(--dark-text);
+  --color-muted: var(--secondary-text);
+  --color-surface: var(--bg-app);
+  --color-line: var(--border-color);
+  --color-warning: var(--warning);
+  --color-danger: var(--error);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0ebfa;
+  color: var(--dark-text);
+  font-family: var(--font-sans);
+  /* `clip` (not `hidden`/`auto`) so the body never becomes its own scroll
+     container: that plus `overscroll-behavior-y: contain` swallowed every
+     scroll gesture, leaving the page stuck. */
+  overflow-x: clip;
+}
+
+/* Keep a visible, themed scrollbar so the page is obviously scrollable */
+html {
+  scrollbar-gutter: stable;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c9bce9 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1ecfb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9bce9;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a98fe0;
+}
+
+/* Hide scrollbars on horizontal chip rails while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe area padding helpers */
+.pb-safe {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(8px, env(safe-area-inset-top));
 }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" width="160" height="200" role="img" aria-label="Textbook cover placeholder">
+  <rect width="160" height="200" fill="#EEE7FF"/>
+  <rect x="34" y="46" width="92" height="108" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="4"/>
+  <path d="M80 46v108" stroke="#C4B5FD" stroke-width="4"/>
+  <path d="M48 72h20M48 88h20M48 104h14M92 72h20M92 88h20M92 104h14" stroke="#6025C7" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M52 168h56" stroke="#C4B5FD" stroke-width="6" stroke-linecap="round"/>
+</svg>

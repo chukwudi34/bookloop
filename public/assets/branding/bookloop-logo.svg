@@ -1,0 +1,28 @@
+<svg width="260" height="72" viewBox="0 0 260 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lCover" x1="8" y1="10" x2="36" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7438E0"/>
+      <stop offset="100%" stop-color="#43158F"/>
+    </linearGradient>
+    <linearGradient id="lPage" x1="14" y1="11" x2="36" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A55EB"/>
+      <stop offset="100%" stop-color="#6025C7"/>
+    </linearGradient>
+    <linearGradient id="rCover" x1="38" y1="10" x2="66" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#16A36A"/>
+    </linearGradient>
+    <linearGradient id="rPage" x1="38" y1="11" x2="62" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2, 6)">
+    <path d="M4 14C4 11.7909 5.79086 10 8 10H29C33.4183 10 37 13.5817 37 18V56C34.5 53.5 30.5 52 26 52H8C5.79086 52 4 50.2091 4 48V14Z" fill="url(#lCover)"/>
+    <path d="M10 11C10 8.79086 11.7909 7 14 7H29C33.4183 7 37 10.5817 37 15V53C34.2 50.2 30 48.5 25 48.5H13C11.3431 48.5 10 47.1569 10 45.5V11Z" fill="url(#lPage)"/>
+    <path d="M70 14C70 11.7909 68.2091 10 66 10H45C40.5817 10 37 13.5817 37 18V56C39.5 53.5 43.5 52 48 52H66C68.2091 52 70 50.2091 70 48V14Z" fill="url(#rCover)"/>
+    <path d="M64 11C64 8.79086 62.2091 7 60 7H45C40.5817 7 37 10.5817 37 15V53C39.8 50.2 44 48.5 49 48.5H61C62.6569 48.5 64 47.1569 64 45.5V11Z" fill="url(#rPage)"/>
+  </g>
+  <text x="84" y="42" fill="#43158F" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8">BookLoop</text>
+  <text x="86" y="58" fill="#17152B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.2">Buy · Sell · Exchange · Reuse</text>
+</svg>
