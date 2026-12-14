@@ -25,6 +25,7 @@ import {
 import { MobileShell } from "@/components/navigation/MobileShell";
 import { BottomSheet } from "@/components/modals/BottomSheet";
 import { ConfirmDialog } from "@/components/modals/ConfirmDialog";
+import { SafeImage } from "@/components/common/SafeImage";
 import {
   ACADEMIC_SESSIONS,
   CLASS_LEVELS,
@@ -105,8 +106,9 @@ export default function ProfilePage() {
       <div className="px-4 pt-safe pb-6 space-y-5">
         {/* Centered Profile Header matching Screen 12 */}
         <section className="pt-6 flex flex-col items-center text-center">
-          <img
+          <SafeImage
             src={user.avatar}
+            fallbackSrc={ASSETS.profiles.placeholder}
             alt={user.fullName}
             className="w-24 h-24 rounded-full object-cover border-4 border-[#EEE7FF] shadow-sm"
           />

@@ -3,6 +3,7 @@ import "./globals.css";
 import { BookLoopProvider } from "@/lib/store";
 import { PwaManager } from "@/components/pwa/PwaManager";
 import { ToastViewport } from "@/components/common/ToastViewport";
+import { AppLoadingGate } from "@/components/common/AppLoadingGate";
 
 export const metadata: Metadata = {
   title: "Buk2Buk — Buy · Sell · Exchange · Reuse Textbooks",
@@ -44,7 +45,7 @@ export default function RootLayout({
       <body className="min-h-full">
         <BookLoopProvider>
           <PwaManager />
-          {children}
+          <AppLoadingGate>{children}</AppLoadingGate>
           <ToastViewport />
         </BookLoopProvider>
       </body>

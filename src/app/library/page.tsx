@@ -14,8 +14,10 @@ import {
 } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
 import { EmptyState } from "@/components/common/EmptyState";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 type LibraryFilter = "All" | "Active" | "Sold" | "Ready to Reuse";
 
@@ -149,8 +151,9 @@ export default function MyBooksLibraryPage() {
                 >
                   <div className="flex items-start gap-3">
                     <Link href={`/books/${book.id}`} className="shrink-0">
-                      <img
+                      <SafeImage
                         src={book.coverImage}
+                        fallbackSrc={ASSETS.books.placeholder}
                         alt={book.title}
                         className="w-20 h-20 rounded-xl object-cover bg-[#F5F1FF]"
                       />

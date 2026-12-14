@@ -7,8 +7,10 @@ import { MobileShell } from "@/components/navigation/MobileShell";
 import { HeaderBar } from "@/components/common/HeaderBar";
 import { EmptyState } from "@/components/common/EmptyState";
 import { ConditionBadge } from "@/components/books/ConditionBadge";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 export default function WishlistPage() {
   const { wishlistIds, getBookById, toggleWishlist, addToCart } =
@@ -44,8 +46,9 @@ export default function WishlistPage() {
               className="rounded-2xl bg-white border border-[#E9E5F1] p-3 flex items-center gap-3"
             >
               <Link href={`/books/${book.id}`} className="shrink-0">
-                <img
+                <SafeImage
                   src={book.coverImage}
+                  fallbackSrc={ASSETS.books.placeholder}
                   alt={book.title}
                   className="w-20 h-20 rounded-xl object-cover"
                 />

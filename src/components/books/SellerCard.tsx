@@ -1,6 +1,8 @@
 import React from "react";
 import { ShieldCheck, Star } from "lucide-react";
 import type { Seller } from "@/types";
+import { ASSETS } from "@/lib/assets";
+import { SafeImage } from "@/components/common/SafeImage";
 
 export function SellerCard({
   seller,
@@ -12,8 +14,9 @@ export function SellerCard({
   return (
     <div className="rounded-2xl bg-white border border-[#E9E5F1] p-3.5 flex items-center justify-between gap-3">
       <div className="flex items-center gap-3 min-w-0">
-        <img
+        <SafeImage
           src={seller.avatar}
+          fallbackSrc={ASSETS.profiles.placeholder}
           alt={seller.name}
           className="w-12 h-12 rounded-full object-cover border border-[#E9E5F1] shrink-0"
         />

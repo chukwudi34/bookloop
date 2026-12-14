@@ -7,8 +7,10 @@ import { MobileShell } from "@/components/navigation/MobileShell";
 import { HeaderBar } from "@/components/common/HeaderBar";
 import { BottomSheet } from "@/components/modals/BottomSheet";
 import { EmptyState } from "@/components/common/EmptyState";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 function ExchangeContent() {
   const searchParams = useSearchParams();
@@ -129,8 +131,9 @@ function ExchangeContent() {
                   key={book.id}
                   className="rounded-2xl bg-white border border-[#E9E5F1] p-3 flex items-center gap-3"
                 >
-                  <img
+                  <SafeImage
                     src={book.coverImage}
+                    fallbackSrc={ASSETS.books.placeholder}
                     alt={book.title}
                     className="w-18 h-18 rounded-xl object-cover shrink-0"
                   />
@@ -174,8 +177,9 @@ function ExchangeContent() {
                 >
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <img
+                      <SafeImage
                         src={ex.partnerAvatar}
+                        fallbackSrc={ASSETS.profiles.placeholder}
                         alt={ex.partnerName}
                         className="w-8 h-8 rounded-full object-cover"
                       />

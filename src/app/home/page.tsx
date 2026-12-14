@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
 import { BookCard } from "@/components/books/BookCard";
+import { SafeImage } from "@/components/common/SafeImage";
 import {
   POPULAR_CLASSES,
   POPULAR_SEARCHES,
@@ -68,8 +69,9 @@ export default function HomeDashboardPage() {
         {/* Top Greeting Header matching Screen 5 */}
         <header className="pt-3 flex items-center justify-between gap-3">
           <Link href="/profile" className="flex items-center gap-3 min-w-0">
-            <img
+            <SafeImage
               src={user.avatar}
+              fallbackSrc={ASSETS.profiles.placeholder}
               alt={user.fullName}
               className="w-11 h-11 rounded-full object-cover border-2 border-[#EEE7FF] shrink-0"
             />

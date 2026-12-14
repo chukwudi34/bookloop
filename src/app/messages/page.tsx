@@ -6,6 +6,8 @@ import { MessageSquare } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
 import { HeaderBar } from "@/components/common/HeaderBar";
 import { EmptyState } from "@/components/common/EmptyState";
+import { SafeImage } from "@/components/common/SafeImage";
+import { ASSETS } from "@/lib/assets";
 import { useBookLoop } from "@/lib/store";
 
 export default function MessagesListPage() {
@@ -35,8 +37,9 @@ export default function MessagesListPage() {
                 className="rounded-2xl bg-white border border-[#E9E5F1] p-3.5 flex items-center gap-3 hover:border-[#6025C7]/40 transition-colors"
               >
                 <div className="relative shrink-0">
-                  <img
+                  <SafeImage
                     src={seller.avatar}
+                    fallbackSrc={ASSETS.profiles.placeholder}
                     alt={seller.name}
                     className="w-12 h-12 rounded-full object-cover border border-[#E9E5F1]"
                   />

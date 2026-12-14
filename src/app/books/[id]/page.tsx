@@ -19,8 +19,10 @@ import { ConditionBadge } from "@/components/books/ConditionBadge";
 import { PriceDisplay } from "@/components/books/PriceDisplay";
 import { SellerCard } from "@/components/books/SellerCard";
 import { BottomSheet } from "@/components/modals/BottomSheet";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira, cn } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 function BookDetailsContent({
   params,
@@ -141,8 +143,9 @@ function BookDetailsContent({
       <div className="pb-28">
         {/* Large Textbook Image Gallery matching Screen 7 */}
         <div className="relative w-full aspect-[4/3.1] bg-[#EEE7FF] overflow-hidden rounded-b-[28px]">
-          <img
+          <SafeImage
             src={book.gallery[activePhoto] || book.coverImage}
+            fallbackSrc={ASSETS.books.placeholder}
             alt={book.title}
             className="w-full h-full object-cover"
           />

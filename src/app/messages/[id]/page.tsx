@@ -10,8 +10,10 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 function ChatDetailContent({
   params,
@@ -88,8 +90,9 @@ function ChatDetailContent({
             <ChevronLeft className="w-5 h-5" />
           </button>
 
-          <img
+          <SafeImage
             src={seller.avatar}
+            fallbackSrc={ASSETS.profiles.placeholder}
             alt={seller.name}
             className="w-10 h-10 rounded-full object-cover border border-[#E9E5F1] shrink-0"
           />
@@ -116,8 +119,9 @@ function ChatDetailContent({
             className="mt-3 rounded-2xl bg-[#F5F1FF] border border-[#E9E5F1] p-2.5 flex items-center justify-between gap-3"
           >
             <div className="flex items-center gap-2.5 min-w-0">
-              <img
+              <SafeImage
                 src={book.coverImage}
+                fallbackSrc={ASSETS.books.placeholder}
                 alt={book.title}
                 className="w-10 h-10 rounded-lg object-cover shrink-0"
               />

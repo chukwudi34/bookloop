@@ -6,6 +6,8 @@ import { CheckCircle2, HeartHandshake, MapPin, Plus } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
 import { HeaderBar } from "@/components/common/HeaderBar";
 import { BottomSheet } from "@/components/modals/BottomSheet";
+import { SafeImage } from "@/components/common/SafeImage";
+import { ASSETS } from "@/lib/assets";
 import { useBookLoop } from "@/lib/store";
 import type { BookListing } from "@/types";
 
@@ -85,8 +87,9 @@ export default function DonationsPage() {
                   key={book.id}
                   className="rounded-2xl bg-white border border-[#E9E5F1] p-3.5 flex items-center gap-3"
                 >
-                  <img
+                  <SafeImage
                     src={book.coverImage}
+                    fallbackSrc={ASSETS.books.placeholder}
                     alt={book.title}
                     className="w-20 h-20 rounded-xl object-cover shrink-0"
                   />
@@ -123,8 +126,9 @@ export default function DonationsPage() {
                 key={record.id}
                 className="rounded-2xl bg-white border border-[#E9E5F1] p-3.5 flex items-center gap-3"
               >
-                <img
+                <SafeImage
                   src={record.bookCover}
+                  fallbackSrc={ASSETS.books.placeholder}
                   alt={record.bookTitle}
                   className="w-16 h-16 rounded-xl object-cover shrink-0"
                 />
@@ -156,8 +160,9 @@ export default function DonationsPage() {
         {selectedBook && (
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <img
+              <SafeImage
                 src={selectedBook.coverImage}
+                fallbackSrc={ASSETS.books.placeholder}
                 alt={selectedBook.title}
                 className="w-20 h-20 rounded-xl object-cover"
               />

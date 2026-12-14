@@ -6,8 +6,10 @@ import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { Check, Clock, RotateCcw, Share2, XCircle } from "lucide-react";
 import { MobileShell } from "@/components/navigation/MobileShell";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 
 function OrderConfirmationContent() {
   const searchParams = useSearchParams();
@@ -92,8 +94,9 @@ function OrderConfirmationContent() {
                 className="flex items-center justify-between gap-2.5"
               >
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <img
+                  <SafeImage
                     src={item.coverImage}
+                    fallbackSrc={ASSETS.books.placeholder}
                     alt={item.title}
                     className="w-10 h-10 rounded-lg object-cover shrink-0"
                   />

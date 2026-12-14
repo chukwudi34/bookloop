@@ -7,8 +7,10 @@ import { MobileShell } from "@/components/navigation/MobileShell";
 import { HeaderBar } from "@/components/common/HeaderBar";
 import { EmptyState } from "@/components/common/EmptyState";
 import { BottomSheet } from "@/components/modals/BottomSheet";
+import { SafeImage } from "@/components/common/SafeImage";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
 import type { OrderRecord } from "@/types";
 
 export default function OrdersPage() {
@@ -107,8 +109,9 @@ export default function OrdersPage() {
                     className="flex items-center justify-between gap-2 text-xs"
                   >
                     <div className="flex items-center gap-2.5 min-w-0">
-                      <img
+                      <SafeImage
                         src={item.coverImage}
+                        fallbackSrc={ASSETS.books.placeholder}
                         alt={item.title}
                         className="w-10 h-10 rounded-lg object-cover shrink-0"
                       />

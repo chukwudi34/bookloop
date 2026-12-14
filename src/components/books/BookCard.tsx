@@ -6,6 +6,8 @@ import { Heart, MapPin } from "lucide-react";
 import type { BookListing } from "@/types";
 import { useBookLoop } from "@/lib/store";
 import { formatNaira, cn } from "@/lib/format";
+import { ASSETS } from "@/lib/assets";
+import { SafeImage } from "@/components/common/SafeImage";
 import { ConditionBadge } from "./ConditionBadge";
 
 export function BookCard({
@@ -23,8 +25,9 @@ export function BookCard({
     <div className="group rounded-2xl bg-white border border-[#E9E5F1] p-2.5 shadow-[0_4px_16px_rgba(23,21,43,0.04)] flex flex-col">
       <div className="relative aspect-[4/3.6] w-full rounded-xl overflow-hidden bg-[#F5F1FF]">
         <Link href={`/books/${book.id}`} className="block w-full h-full">
-          <img
+          <SafeImage
             src={book.coverImage}
+            fallbackSrc={ASSETS.books.placeholder}
             alt={book.title}
             className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
           />
