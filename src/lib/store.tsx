@@ -461,7 +461,7 @@ export function BookLoopProvider({ children }: { children: React.ReactNode }) {
         });
       } else {
         setLoadError(
-          error instanceof Error ? error.message : "Unable to load BookLoop data."
+          error instanceof Error ? error.message : "Unable to load SkoolBuk data."
         );
         setApiStatus("offline");
       }
@@ -508,7 +508,7 @@ export function BookLoopProvider({ children }: { children: React.ReactNode }) {
       state.sellers[0] ??
       {
         id: sellerId,
-        name: "BookLoop Seller",
+        name: "SkoolBuk Seller",
         handle: "@bookloop",
         avatar: avatarUrl(),
         memberSince: "2026",
@@ -968,8 +968,7 @@ export function BookLoopProvider({ children }: { children: React.ReactNode }) {
           .filter((x): x is NonNullable<typeof x> => x !== null);
 
         const subtotal = items.reduce((sum, i) => sum + i.price * i.quantity, 0);
-        const deliveryFee =
-          deliveryOption === "home" ? 1000 : deliveryOption === "community" ? 300 : 500;
+        const deliveryFee = 0;
 
         const newOrder: OrderRecord = {
           id: `ord-${Date.now()}`,

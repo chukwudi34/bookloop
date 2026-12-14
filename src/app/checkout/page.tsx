@@ -48,8 +48,7 @@ function CheckoutContent() {
     0
   );
   const itemCount = items.reduce((sum, i) => sum + i.quantity, 0);
-  const deliveryFee =
-    deliveryOption === "home" ? 1000 : deliveryOption === "community" ? 300 : 500;
+  const deliveryFee = 0;
   const total = Math.max(0, subtotal + deliveryFee - discount);
 
   const handleConfirmOrder = async () => {
@@ -111,21 +110,21 @@ function CheckoutContent() {
                 id: "school" as const,
                 title: "Pickup at School",
                 subtitle: "Meet verified parent at school gate",
-                price: 500,
+                price: 0,
                 icon: School,
               },
               {
                 id: "community" as const,
                 title: "Community Pickup",
-                subtitle: `${user.location} BookLoop Partner Hub`,
-                price: 300,
+                subtitle: `${user.location} SkoolBuk Partner Hub`,
+                price: 0,
                 icon: Building2,
               },
               {
                 id: "home" as const,
-                title: "Home Delivery (₦1,000)",
+                title: "Home Delivery",
                 subtitle: "Same-day dispatch rider in city",
-                price: 1000,
+                price: 0,
                 icon: Home,
               },
             ].map((opt) => {

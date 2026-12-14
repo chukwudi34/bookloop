@@ -28,11 +28,11 @@ export default function SplashWelcomePage() {
         >
           <img
             src={ASSETS.branding.mark}
-            alt="BookLoop mark"
+            alt="SkoolBuk mark"
             className="w-20 h-16 object-contain"
           />
           <h1 className="mt-2 text-[34px] font-extrabold tracking-tight text-[#43158F] leading-none">
-            BookLoop
+            SkoolBuk
           </h1>
           <p className="mt-1.5 text-[12px] font-medium text-[#77758A] tracking-wide">
             Buy · Sell · Exchange · Reuse
@@ -106,7 +106,7 @@ export default function SplashWelcomePage() {
       <BottomSheet
         open={learnMoreOpen}
         onClose={() => setLearnMoreOpen(false)}
-        title="How BookLoop Works"
+        title="How SkoolBuk Works"
       >
         <div className="space-y-3">
           <div className="flex items-start gap-3 rounded-2xl bg-[#FAF9FF] p-3.5 border border-[#E9E5F1]">

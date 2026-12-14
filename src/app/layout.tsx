@@ -5,15 +5,15 @@ import { PwaManager } from "@/components/pwa/PwaManager";
 import { ToastViewport } from "@/components/common/ToastViewport";
 
 export const metadata: Metadata = {
-  title: "BookLoop — Buy · Sell · Exchange · Reuse Textbooks",
+  title: "SkoolBuk — Buy · Sell · Exchange · Reuse Textbooks",
   description:
     "Give Books Another Chance. Save Money. Support Another Learner. Mobile-first educational textbook marketplace.",
-  applicationName: "BookLoop",
+  applicationName: "SkoolBuk",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "BookLoop",
+    title: "SkoolBuk",
   },
   icons: {
     icon: [

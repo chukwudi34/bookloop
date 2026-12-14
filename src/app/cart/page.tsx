@@ -34,7 +34,7 @@ export default function CartPage() {
     (sum, item) => sum + item.book.price * item.quantity,
     0
   );
-  const deliveryEstimate = items.length > 0 ? 500 : 0;
+  const deliveryEstimate = 0;
   const total = Math.max(0, subtotal + deliveryEstimate - appliedDiscount);
   const totalCount = items.reduce((sum, i) => sum + i.quantity, 0);
 
@@ -42,7 +42,7 @@ export default function CartPage() {
     const code = promoCode.trim().toUpperCase();
     if (code === "LOOP500" || code === "SAVE500") {
       setAppliedDiscount(500);
-      showToast("₦500 BookLoop discount applied!");
+      showToast("₦500 SkoolBuk discount applied!");
     } else if (code === "BOOK10") {
       const disc = Math.round(subtotal * 0.1);
       setAppliedDiscount(disc);
