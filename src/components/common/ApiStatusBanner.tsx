@@ -13,7 +13,7 @@ export function ApiStatusBanner() {
       <AlertTriangle className="w-4 h-4 text-[#D94848] shrink-0 mt-0.5" />
       <div className="flex-1 min-w-0">
         <p className="text-[11px] font-bold text-[#B33A3A]">
-          Can&apos;t reach SkoolBuk
+          Can&apos;t reach Buk2Buk
         </p>
         <p className="text-[11px] text-[#8A5A5A] leading-snug">{loadError}</p>
       </div>

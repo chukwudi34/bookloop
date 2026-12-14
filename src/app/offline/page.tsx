@@ -12,7 +12,7 @@ export default function OfflinePage() {
       <div className="flex-1 flex flex-col items-center justify-center px-7 text-center">
         <img
           src={ASSETS.branding.mark}
-          alt="SkoolBuk"
+          alt="Buk2Buk"
           className="w-16 h-14 object-contain mb-4"
         />
         <div className="w-16 h-16 rounded-full bg-[#EEE7FF] text-[#6025C7] flex items-center justify-center mb-4">

@@ -425,7 +425,7 @@ export default function SellBookPage() {
                 [
                   "Sale",
                   "Sell for Cash",
-                  "Receive instant payout to your SkoolBuk Wallet",
+                  "Receive instant payout to your Buk2Buk Wallet",
                 ],
                 [
                   "Exchange",

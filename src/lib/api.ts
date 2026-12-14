@@ -91,7 +91,7 @@ async function request<T>(
 ): Promise<Envelope<T>> {
   if (!API_CONFIGURED) {
     throw new ApiError(
-      "The SkoolBuk API URL is not configured. Set NEXT_PUBLIC_API_BASE_URL.",
+      "The Buk2Buk API URL is not configured. Set NEXT_PUBLIC_API_BASE_URL.",
       0
     );
   }
@@ -123,7 +123,7 @@ async function request<T>(
     });
   } catch {
     throw new ApiError(
-      "Cannot reach the SkoolBuk server. Check your connection and try again.",
+      "Cannot reach the Buk2Buk server. Check your connection and try again.",
       0
     );
   }
@@ -380,7 +380,7 @@ export function mapSeller(user: ApiUser | null | undefined): Seller {
   if (!user) {
     return {
       id: "unknown",
-      name: "SkoolBuk Seller",
+      name: "Buk2Buk Seller",
       handle: "@bookloop",
       avatar: avatarUrl(),
       memberSince: "2026",
@@ -522,7 +522,7 @@ export function mapExchange(dto: ApiExchange): ExchangeOffer {
     wantedBookTitle: wanted?.title ?? "",
     wantedBookCover: coverUrl(wanted?.coverImage),
     cashAdjustment: baseAmount(dto.cash_adjustment_kobo),
-    partnerName: dto.partner?.name ?? "SkoolBuk parent",
+    partnerName: dto.partner?.name ?? "Buk2Buk parent",
     partnerAvatar: avatarUrl(dto.partner?.avatar_url),
     school: wanted?.school ?? "",
     status: (dto.status.charAt(0).toUpperCase() +
@@ -545,7 +545,7 @@ export function mapDonation(dto: ApiDonation): DonationRecord {
     bookTitle: dto.book_title,
     bookCover: coverUrl(dto.book_cover_url),
     classLevel: (dto.class_level as ClassLevel) ?? "Primary 5",
-    recipientOrDonor: dto.partner_name ?? "SkoolBuk parent",
+    recipientOrDonor: dto.partner_name ?? "Buk2Buk parent",
     school: dto.school ?? "",
     status: statusMap[dto.status] ?? "Requested",
     date: dto.created_at

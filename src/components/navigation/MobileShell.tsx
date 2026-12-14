@@ -23,7 +23,7 @@ export function MobileShell({
       <aside className="hidden xl:flex fixed left-8 top-1/2 -translate-y-1/2 w-64 flex-col gap-3 rounded-3xl bg-white/90 backdrop-blur border border-[#E9E5F1] p-5 shadow-sm">
         <img
           src={ASSETS.branding.logo}
-          alt="SkoolBuk"
+          alt="Buk2Buk"
           className="h-10 w-auto object-contain object-left"
         />
         <p className="text-xs font-medium text-[#77758A] leading-relaxed">

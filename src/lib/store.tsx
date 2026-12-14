@@ -461,7 +461,7 @@ export function BookLoopProvider({ children }: { children: React.ReactNode }) {
         });
       } else {
         setLoadError(
-          error instanceof Error ? error.message : "Unable to load SkoolBuk data."
+          error instanceof Error ? error.message : "Unable to load Buk2Buk data."
         );
         setApiStatus("offline");
       }
@@ -508,7 +508,7 @@ export function BookLoopProvider({ children }: { children: React.ReactNode }) {
       state.sellers[0] ??
       {
         id: sellerId,
-        name: "SkoolBuk Seller",
+        name: "Buk2Buk Seller",
         handle: "@bookloop",
         avatar: avatarUrl(),
         memberSince: "2026",

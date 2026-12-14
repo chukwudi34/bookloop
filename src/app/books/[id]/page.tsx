@@ -78,7 +78,7 @@ function BookDetailsContent({
   const savings = Math.max(0, book.originalPrice - book.price);
 
   const handleShare = async () => {
-    const shareText = `${book.title} (${formatNaira(book.price)}) on SkoolBuk`;
+    const shareText = `${book.title} (${formatNaira(book.price)}) on Buk2Buk`;
     if (navigator.share) {
       try {
         await navigator.share({

@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "SkoolBuk — Educational Textbook Marketplace",
-    short_name: "SkoolBuk",
+    name: "Buk2Buk — Educational Textbook Marketplace",
+    short_name: "Buk2Buk",
     description:
       "Give Books Another Chance. Buy, Sell, Exchange & Reuse school textbooks within your community.",
     start_url: "/home",

@@ -116,7 +116,7 @@ function CheckoutContent() {
               {
                 id: "community" as const,
                 title: "Community Pickup",
-                subtitle: `${user.location} SkoolBuk Partner Hub`,
+                subtitle: `${user.location} Buk2Buk Partner Hub`,
                 price: 0,
                 icon: Building2,
               },

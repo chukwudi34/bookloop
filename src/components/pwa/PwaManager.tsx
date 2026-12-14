@@ -116,7 +116,7 @@ export function PwaManager() {
           <div className="flex items-center gap-2.5 min-w-0">
             <RefreshCw className="w-4 h-4 text-[#86EFAC] shrink-0" />
             <p className="text-xs font-medium truncate">
-              New SkoolBuk update ready
+              New Buk2Buk update ready
             </p>
           </div>
           <button
@@ -134,12 +134,12 @@ export function PwaManager() {
           <div className="flex items-center gap-2.5 min-w-0">
             <img
               src={ASSETS.icons.icon192}
-              alt="SkoolBuk App Icon"
+              alt="Buk2Buk App Icon"
               className="w-9 h-9 rounded-xl border border-[#E9E5F1] shrink-0"
             />
             <div className="min-w-0">
               <p className="text-xs font-bold text-[#17152B] truncate">
-                Install SkoolBuk App
+                Install Buk2Buk App
               </p>
               <p className="text-[11px] text-[#77758A] truncate">
                 {isIOS ? "Add to iPhone Home Screen" : "Fast offline textbook access"}
@@ -183,7 +183,7 @@ export function PwaManager() {
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-[#17152B]">
-                    Install SkoolBuk
+                    Install Buk2Buk
                   </h3>
                   <p className="text-xs text-[#77758A]">
                     Works standalone on iPhone & Android

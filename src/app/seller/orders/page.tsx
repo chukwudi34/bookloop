@@ -203,7 +203,7 @@ export default function SellerOrdersPage() {
                       Order #{order.reference}
                     </p>
                     <p className="text-[11px] text-[#77758A]">
-                      {order.buyer.name ?? "SkoolBuk parent"} ·{" "}
+                      {order.buyer.name ?? "Buk2Buk parent"} ·{" "}
                       {order.delivery_address}
                     </p>
                   </div>

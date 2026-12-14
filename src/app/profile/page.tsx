@@ -216,7 +216,7 @@ export default function ProfilePage() {
             <div className="flex items-center gap-3">
               <Info className="w-5 h-5 text-[#17152B]" />
               <span className="text-sm font-semibold text-[#17152B]">
-                About SkoolBuk
+                About Buk2Buk
               </span>
             </div>
             <ChevronRight className="w-4 h-4 text-[#77758A]" />
@@ -514,16 +514,16 @@ export default function ProfilePage() {
         </div>
       </BottomSheet>
 
-      {/* About SkoolBuk Sheet */}
+      {/* About Buk2Buk Sheet */}
       <BottomSheet
         open={aboutOpen}
         onClose={() => setAboutOpen(false)}
-        title="About SkoolBuk"
+        title="About Buk2Buk"
       >
         <div className="text-center space-y-3 py-2">
           <img
             src={ASSETS.branding.logo}
-            alt="SkoolBuk"
+            alt="Buk2Buk"
             className="h-12 mx-auto object-contain"
           />
           <p className="text-xs text-[#77758A] leading-relaxed">
@@ -538,7 +538,7 @@ export default function ProfilePage() {
 
       <ConfirmDialog
         open={logoutOpen}
-        title="Sign out of SkoolBuk?"
+        title="Sign out of Buk2Buk?"
         description="You can sign back in anytime. Your local demo library remains saved on this device."
         confirmLabel="Logout"
         danger

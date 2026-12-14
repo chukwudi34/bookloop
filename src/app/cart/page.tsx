@@ -42,7 +42,7 @@ export default function CartPage() {
     const code = promoCode.trim().toUpperCase();
     if (code === "LOOP500" || code === "SAVE500") {
       setAppliedDiscount(500);
-      showToast("₦500 SkoolBuk discount applied!");
+      showToast("₦500 Buk2Buk discount applied!");
     } else if (code === "BOOK10") {
       const disc = Math.round(subtotal * 0.1);
       setAppliedDiscount(disc);
