@@ -61,6 +61,7 @@ export default function AuthPage() {
   const [otpCode, setOtpCode] = useState(["", "", "", ""]);
   const [phoneOtp, setPhoneOtp] = useState(["", "", "", ""]);
   const [busy, setBusy] = useState(false);
+  const [resending, setResending] = useState(false);
 
   const loginForm = useForm<z.infer<typeof loginSchema>>({
     resolver: zodResolver(loginSchema),
@@ -161,12 +162,13 @@ export default function AuthPage() {
   };
 
   const onResendCode = async () => {
-    setBusy(true);
+    setResending(true);
 
     try {
       await resendVerificationEmail();
+      showToast("Code resent! Check your inbox (and spam folder).", "info");
     } finally {
-      setBusy(false);
+      setResending(false);
     }
   };
 
@@ -523,7 +525,8 @@ export default function AuthPage() {
               Verify Your Email
             </h1>
             <p className="mt-1.5 text-xs text-[#77758A] leading-relaxed">
-              Enter the 4-digit code sent to your email address.
+              Enter the 4-digit code sent to your email address. Can&apos;t
+              find it? Check your spam or junk folder too.
             </p>
             <div className="mt-6 grid grid-cols-4 gap-3">
               {otpCode.map((digit, i) => (
@@ -552,18 +555,21 @@ export default function AuthPage() {
             <button
               type="button"
               onClick={onVerifyEmail}
-              disabled={busy}
-              className="mt-6 w-full rounded-full bg-[#6025C7] py-3.5 text-sm font-bold text-white disabled:opacity-60"
+              disabled={busy || resending}
+              className="mt-6 w-full rounded-full bg-[#6025C7] py-3.5 text-sm font-bold text-white disabled:opacity-60 flex items-center justify-center gap-2"
             >
+              {busy && (
+                <span className="h-4 w-4 rounded-full border-2 border-white/40 border-t-white animate-spin" />
+              )}
               {busy ? "Verifying..." : "Verify Email"}
             </button>
             <button
               type="button"
               onClick={onResendCode}
-              disabled={busy}
+              disabled={busy || resending}
               className="mt-3 text-xs font-bold text-[#6025C7] disabled:opacity-60"
             >
-              Didn&apos;t get it? Resend code
+              {resending ? "Resending code..." : "Didn't get it? Resend code"}
             </button>
           </div>
         )}
